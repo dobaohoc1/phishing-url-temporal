@@ -1,0 +1,354 @@
+{
+  "run": "main_hybrid_s42",
+  "seed": 42,
+  "checkpointSha256": "40a14ef4b27d6f806d83acf6aa5cf197409fbd5f41bbd6a3eebc792e2249b00a",
+  "dataSha256": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67",
+  "method": "Original mask and lexical held fixed for embedding occlusion and IG. Ablation operates at inference.",
+  "steps": 192,
+  "maxReplayError": 0.000039090586854112486,
+  "cases": [
+    {
+      "category": "TP",
+      "sample": "0d2ea7cd5411",
+      "length": 37,
+      "probability": 0.11246341937214197,
+      "logged": 0.11246635,
+      "logitDifference": -3.435275171212587,
+      "completenessError": 0.0002009475085800183,
+      "strongestOcclusion": [
+        {
+          "start": 1,
+          "end": 5,
+          "deltaProbability": -0.884969809698219
+        },
+        {
+          "start": 36,
+          "end": 37,
+          "deltaProbability": -0.8842494571392799
+        },
+        {
+          "start": 6,
+          "end": 10,
+          "deltaProbability": -0.11044696134168397
+        }
+      ],
+      "strongestIg": [
+        {
+          "position": 37,
+          "value": -4.577288690617927
+        },
+        {
+          "position": 33,
+          "value": -1.0378197256189214
+        },
+        {
+          "position": 36,
+          "value": 0.6480968096324994
+        },
+        {
+          "position": 31,
+          "value": 0.6125238878788022
+        },
+        {
+          "position": 5,
+          "value": -0.5003176627654584
+        }
+      ],
+      "strongestAttention": [
+        {
+          "position": 9,
+          "value": 0.11912816813512735
+        },
+        {
+          "position": 10,
+          "value": 0.07736933352739556
+        },
+        {
+          "position": 17,
+          "value": 0.05120319833063906
+        },
+        {
+          "position": 16,
+          "value": 0.0500443545486996
+        },
+        {
+          "position": 33,
+          "value": 0.04907700214389027
+        }
+      ],
+      "inferenceAblation": {
+        "zero_lexical": 0.10422563127208645,
+        "use_mean": 0.11088291017140399,
+        "hide_kernel7": 0.4192433101562063
+      }
+    },
+    {
+      "category": "FP",
+      "sample": "04b5c2cce41c",
+      "length": 28,
+      "probability": 0.1118551945322622,
+      "logged": 0.111880995,
+      "logitDifference": -3.0825869979870344,
+      "completenessError": 0.0005388650586617416,
+      "strongestOcclusion": [
+        {
+          "start": 1,
+          "end": 5,
+          "deltaProbability": -0.884081202003666
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "deltaProbability": -0.8454844599085725
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "deltaProbability": -0.10533844194324238
+        }
+      ],
+      "strongestIg": [
+        {
+          "position": 28,
+          "value": -5.84641220123261
+        },
+        {
+          "position": 27,
+          "value": 2.460642161696774
+        },
+        {
+          "position": 23,
+          "value": 2.154093315945205
+        },
+        {
+          "position": 25,
+          "value": 1.2384761889247726
+        },
+        {
+          "position": 5,
+          "value": -0.6468424508985083
+        }
+      ],
+      "strongestAttention": [
+        {
+          "position": 9,
+          "value": 0.15477006781592073
+        },
+        {
+          "position": 27,
+          "value": 0.10354321482766028
+        },
+        {
+          "position": 10,
+          "value": 0.08499108380773267
+        },
+        {
+          "position": 28,
+          "value": 0.06206234607854552
+        },
+        {
+          "position": 16,
+          "value": 0.051430197829540114
+        }
+      ],
+      "inferenceAblation": {
+        "zero_lexical": 0.1324703801315328,
+        "use_mean": 0.07292788157214049,
+        "hide_kernel7": 0.2286717479730122
+      }
+    },
+    {
+      "category": "FN",
+      "sample": "55b79d3f3093",
+      "length": 31,
+      "probability": 0.11131680563467634,
+      "logged": 0.111340858,
+      "logitDifference": -3.4158106075801076,
+      "completenessError": 0.005167518477539268,
+      "strongestOcclusion": [
+        {
+          "start": 31,
+          "end": 31,
+          "deltaProbability": -0.8864430827532856
+        },
+        {
+          "start": 1,
+          "end": 5,
+          "deltaProbability": -0.8820996864718375
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "deltaProbability": -0.16001174363731058
+        }
+      ],
+      "strongestIg": [
+        {
+          "position": 31,
+          "value": -6.361345225902894
+        },
+        {
+          "position": 28,
+          "value": 1.6551879557813478
+        },
+        {
+          "position": 29,
+          "value": 1.620061286612077
+        },
+        {
+          "position": 13,
+          "value": -1.0731219978230722
+        },
+        {
+          "position": 19,
+          "value": -0.7261293061888174
+        }
+      ],
+      "strongestAttention": [
+        {
+          "position": 31,
+          "value": 0.1267478261849195
+        },
+        {
+          "position": 9,
+          "value": 0.11063434403169903
+        },
+        {
+          "position": 10,
+          "value": 0.0737171880253248
+        },
+        {
+          "position": 27,
+          "value": 0.05932171451471182
+        },
+        {
+          "position": 26,
+          "value": 0.047884845366760034
+        }
+      ],
+      "inferenceAblation": {
+        "zero_lexical": 0.1111340657330871,
+        "use_mean": 0.0704553504549587,
+        "hide_kernel7": 0.2055199003364922
+      }
+    },
+    {
+      "category": "TN",
+      "sample": "e27c48d86370",
+      "length": 22,
+      "probability": 0.11121029641314589,
+      "logged": 0.111249387,
+      "logitDifference": -3.230050040843101,
+      "completenessError": 0.0011621504412917538,
+      "strongestOcclusion": [
+        {
+          "start": 1,
+          "end": 5,
+          "deltaProbability": -0.8858520682712026
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "deltaProbability": -0.8808516169139582
+        },
+        {
+          "start": 6,
+          "end": 10,
+          "deltaProbability": -0.3246163675323889
+        }
+      ],
+      "strongestIg": [
+        {
+          "position": 22,
+          "value": -7.746350624041483
+        },
+        {
+          "position": 16,
+          "value": 5.676811794995421
+        },
+        {
+          "position": 20,
+          "value": 2.4401325500586792
+        },
+        {
+          "position": 21,
+          "value": 1.4377971540291654
+        },
+        {
+          "position": 5,
+          "value": -1.109218574254768
+        }
+      ],
+      "strongestAttention": [
+        {
+          "position": 21,
+          "value": 0.13859482630261363
+        },
+        {
+          "position": 9,
+          "value": 0.13151472085705374
+        },
+        {
+          "position": 20,
+          "value": 0.11632753150714509
+        },
+        {
+          "position": 22,
+          "value": 0.08864810153236874
+        },
+        {
+          "position": 10,
+          "value": 0.06626241920470463
+        }
+      ],
+      "inferenceAblation": {
+        "zero_lexical": 0.13791008641782848,
+        "use_mean": 0.041620331456503415,
+        "hide_kernel7": 0.1605526618523356
+      }
+    }
+  ],
+  "ablation": {
+    "n": 96,
+    "positives": 48,
+    "maxReplayError": 0.0001957570681472287,
+    "results": [
+      {
+        "variant": "full",
+        "ap": 0.9884431782584161,
+        "auc": 0.9856770833333331,
+        "f1": 0.9565217391304348,
+        "tp": 44,
+        "fp": 0,
+        "fn": 4
+      },
+      {
+        "variant": "zero_lexical",
+        "ap": 0.9885060977738673,
+        "auc": 0.986111111111111,
+        "f1": 0.9565217391304348,
+        "tp": 44,
+        "fp": 0,
+        "fn": 4
+      },
+      {
+        "variant": "use_mean",
+        "ap": 0.9875393546375121,
+        "auc": 0.9843749999999999,
+        "f1": 0.945054945054945,
+        "tp": 43,
+        "fp": 0,
+        "fn": 5
+      },
+      {
+        "variant": "hide_kernel7",
+        "ap": 0.9824433948880142,
+        "auc": 0.9774305555555555,
+        "f1": 0.9019607843137255,
+        "tp": 46,
+        "fp": 8,
+        "fn": 2
+      }
+    ]
+  }
+}

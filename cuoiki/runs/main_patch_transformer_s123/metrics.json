@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "model": "patch_transformer",
+    "seed": 123,
+    "config": "configs/base.yaml",
+    "config_sha256": "60ff88d5d9f190e92581a64e7419ef88605a77710ee5a23595f3d383bde48fb0",
+    "data_sha256": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67",
+    "source_manifest": {
+      "dataset_version": "v1-2026-11-17",
+      "sources": [
+        "http://data.phishtank.com/data/online-valid.csv",
+        "https://tranco-list.eu/top-1m.csv.zip (top 60k)"
+      ],
+      "license_note": "PhishTank (Cisco Talos) + Tranco; chi dung hoc thuat offline",
+      "terms_url": "https://phishtank.org/developer_info.php",
+      "build_date": "2026-11-17",
+      "schema": "url,label,verification_time (label: 1=phish PhishTank verified, 0=benign Tranco)",
+      "rows_phish": 67844,
+      "rows_benign": 60000,
+      "rows_total": 127844,
+      "quality": {
+        "dup_url_exact": 9,
+        "phish_ratio": 0.5307,
+        "time_min": "2011-02-19T00:05:43+00:00",
+        "time_max": "2026-10-11T08:11:34+00:00"
+      },
+      "checksums": {
+        "sha256_phishtank": "4405ee6797ae485963e2a668b782f10668175bc0e10dc63992bed1561fec3263",
+        "sha256_dataset": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67"
+      }
+    },
+    "variant": "full",
+    "epochs_requested": 3,
+    "limit": null,
+    "data": "data/processed/dataset.csv",
+    "n_train": 71082,
+    "n_valid": 13968,
+    "n_test": 14145,
+    "dedup_removed": 26297,
+    "group_dropped": 2352,
+    "vocab_size": 68,
+    "lex_dim": 20,
+    "max_len": 200,
+    "threshold_at_1fpr": 0.22466637194156647,
+    "params": 145537,
+    "train_seconds": 688.54,
+    "inference_seconds": 10.4552,
+    "validation_fpr_at_threshold": 0.009947587977323778,
+    "model_bytes": 590042
+  },
+  "test": {
+    "auroc": 0.9834847086216867,
+    "auprc": 0.9814668815492309,
+    "r_at_1fpr": 0.903137789904502,
+    "brier": 0.03712398558855057,
+    "ece": 0.027020565253416128,
+    "threshold": 0.22466637194156647,
+    "accuracy": 0.9588547189819724,
+    "precision": 0.9838332269729845,
+    "recall": 0.9013837458585071,
+    "f1": 0.9408055329536208,
+    "mcc": 0.9114125122104075,
+    "tp": 4625.0,
+    "fp": 76.0,
+    "fn": 506.0,
+    "tn": 8938.0,
+    "temperature": 1.4000000000000004,
+    "ece_raw": 0.03699263680676333,
+    "brier_raw": 0.03921850398182869,
+    "ece_cal": 0.027020565253416128,
+    "brier_cal": 0.03712398558855057,
+    "bootstrap_auroc_ci": [
+      0.9811235627792827,
+      0.9855563439767832
+    ],
+    "bootstrap_auprc_ci": [
+      0.9791968770959283,
+      0.9835460861237447
+    ]
+  },
+  "drift": [
+    {
+      "bucket": "0",
+      "start": "2026-07-22T00:05:20+00:00",
+      "end": "2026-08-07T23:42:26+00:00",
+      "n": 4715,
+      "pos_rate": 0.271049827337265,
+      "auroc": 0.985649356651336,
+      "auprc": 0.9775503185764614,
+      "r_at_1fpr": 0.9006259780907668,
+      "f1": 0.9356677524429968
+    },
+    {
+      "bucket": "1",
+      "start": "2026-08-07T23:42:26+00:00",
+      "end": "2026-09-08T20:11:44+00:00",
+      "n": 4715,
+      "pos_rate": 0.3917285203933716,
+      "auroc": 0.9831912959233526,
+      "auprc": 0.9829043924307506,
+      "r_at_1fpr": 0.9047103410936654,
+      "f1": 0.9424054206662902
+    },
+    {
+      "bucket": "2",
+      "start": "2026-09-08T20:11:44+00:00",
+      "end": "2026-10-11T07:31:20+00:00",
+      "n": 4715,
+      "pos_rate": 0.4254506826400757,
+      "auroc": 0.9823902232026697,
+      "auprc": 0.9836590595577854,
+      "r_at_1fpr": 0.9042871385842473,
+      "f1": 0.9426186750130411
+    }
+  ],
+  "history": [
+    {
+      "auroc": 0.9853971111939779,
+      "auprc": 0.9813399508568653,
+      "r_at_1fpr": 0.9097207187702966,
+      "loss": 0.09481931494765415,
+      "epoch": 1
+    },
+    {
+      "auroc": 0.9871636036849754,
+      "auprc": 0.984166385502484,
+      "r_at_1fpr": 0.9255250054124269,
+      "loss": 0.04406652110749978,
+      "epoch": 2
+    },
+    {
+      "auroc": 0.9872181737312511,
+      "auprc": 0.9841039486855013,
+      "r_at_1fpr": 0.9248755141805586,
+      "loss": 0.039035379176598876,
+      "epoch": 3
+    }
+  ]
+}

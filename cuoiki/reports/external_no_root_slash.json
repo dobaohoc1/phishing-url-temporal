@@ -1,0 +1,183 @@
+{
+  "sources": {
+    "phish": {
+      "source": "https://data.phishtank.com/data/online-valid.csv.gz",
+      "finalSource": "https://cdn.phishtank.com/datadumps/verified_online.csv.gz",
+      "downloadedAt": "2026-12-07T05:23:19.157Z",
+      "lastModified": "Mon, 07 Dec 2026 05:22:01 GMT",
+      "etag": "\"b8ab6a226019c519f039574dde310489\"",
+      "terms": "https://phishtank.org/developer_info.php",
+      "sha256": "cc9de929143433f6fef89ca54d6e500aec9125973a6b67d21e6974f98965b576"
+    },
+    "benign": {
+      "source": "https://tranco-list.eu/top-1m.csv.zip",
+      "finalSource": "https://tranco-list.eu/download/daily/top-1m.csv.zip",
+      "downloadedAt": "2026-12-07T05:22:39.705Z",
+      "lastModified": "Sun, 06 Dec 2026 22:20:49 GMT",
+      "etag": "\"18eeca394588f86a-937695\"",
+      "terms": "https://tranco-list.eu/",
+      "sha256": "b36f0303c743b0d5ede62d3aedf4deb01c664c1059481bc7a31bf77702d41792"
+    }
+  },
+  "cutoff": "2026-10-11T08:11:34+00:00",
+  "counts": {
+    "feedRows": 41986,
+    "afterCutoff": 3642,
+    "oldDomains": 1356,
+    "duplicates": 265
+  },
+  "phish": {
+    "urls": 2021,
+    "domains": 1872,
+    "start": "2026-10-11T13:11:30+00:00",
+    "end": "2026-12-07T04:02:17+00:00"
+  },
+  "benign": {
+    "urls": 7682,
+    "domains": 7682,
+    "timeBasis": "Tranco snapshot date",
+    "rootTrailingSlash": false
+  },
+  "overlapWithOriginal": 0,
+  "overlapAcrossClasses": 0,
+  "runs": {
+    "hybrid": [
+      {
+        "seed": 42,
+        "checkpointSha256": "40a14ef4b27d6f806d83acf6aa5cf197409fbd5f41bbd6a3eebc792e2249b00a",
+        "metrics": {
+          "auroc": 0.8436330338269312,
+          "auprc": 0.8371888175428364,
+          "r_at_1fpr": 0.7169717961405245,
+          "brier": 0.7525398800142089,
+          "ece": 0.7789605593526303,
+          "threshold": 0.11147180199623108,
+          "accuracy": 0.1941667525507575,
+          "precision": 0.19694752247543382,
+          "recall": 0.9322117763483424,
+          "f1": 0.32519202554587034,
+          "mcc": -0.2333184539432169,
+          "tp": 1884.0,
+          "fp": 7682.0,
+          "fn": 137.0,
+          "tn": 0.0,
+          "lockedFpr": 1.0
+        }
+      },
+      {
+        "seed": 7,
+        "checkpointSha256": "e435524832d20251acb0b188bc947d14605cc073438d25b3e379c51ed62406d9",
+        "metrics": {
+          "auroc": 0.8448194504436044,
+          "auprc": 0.8392024816706866,
+          "r_at_1fpr": 0.7328055418109847,
+          "brier": 0.7536931346568286,
+          "ece": 0.7786132389378932,
+          "threshold": 0.1395667940378189,
+          "accuracy": 0.19282696073379368,
+          "precision": 0.19585470532816915,
+          "recall": 0.925779317169718,
+          "f1": 0.32331086918956276,
+          "mcc": -0.24430352610083558,
+          "tp": 1871.0,
+          "fp": 7682.0,
+          "fn": 150.0,
+          "tn": 0.0,
+          "lockedFpr": 1.0
+        }
+      },
+      {
+        "seed": 123,
+        "checkpointSha256": "84110b63a2e3ff98147a450999f6831848ea8716424e6244df1e81a0424530cd",
+        "metrics": {
+          "auroc": 0.8075230259314428,
+          "auprc": 0.8092047241849262,
+          "r_at_1fpr": 0.7085601187530925,
+          "brier": 0.7138218091695582,
+          "ece": 0.755428347253899,
+          "threshold": 0.10296419262886047,
+          "accuracy": 0.19334226527877976,
+          "precision": 0.1962118041021348,
+          "recall": 0.9277585353785255,
+          "f1": 0.32391811350090693,
+          "mcc": -0.23973245681257097,
+          "tp": 1875.0,
+          "fp": 7681.0,
+          "fn": 146.0,
+          "tn": 1.0,
+          "lockedFpr": 0.9998698255662588
+        }
+      }
+    ],
+    "patch_transformer": [
+      {
+        "seed": 42,
+        "checkpointSha256": "a383e3a6051202d875dfab39c0f992fc20ca6bd987552d8781bf77781ed79a8a",
+        "metrics": {
+          "auroc": 0.8522042248141455,
+          "auprc": 0.821501190889411,
+          "r_at_1fpr": 0.6615536862939139,
+          "brier": 0.4970107079362403,
+          "ece": 0.5352148501589323,
+          "threshold": 0.32443010807037354,
+          "accuracy": 0.3818406678346903,
+          "precision": 0.23962288856880976,
+          "recall": 0.9054923305294409,
+          "f1": 0.3789604472975771,
+          "mcc": 0.14836671728783987,
+          "tp": 1830.0,
+          "fp": 5807.0,
+          "fn": 191.0,
+          "tn": 1875.0,
+          "lockedFpr": 0.7559229367352251
+        }
+      },
+      {
+        "seed": 7,
+        "checkpointSha256": "9568bc27bcfbeb970345ac4d249b7bacc8d9efe30a6c4ee9de9fb41fe35e536d",
+        "metrics": {
+          "auroc": 0.8324730076451876,
+          "auprc": 0.7888271807110162,
+          "r_at_1fpr": 0.6244433448787728,
+          "brier": 0.40159297082332673,
+          "ece": 0.4553074431752011,
+          "threshold": 0.14275918900966644,
+          "accuracy": 0.35720911058435534,
+          "precision": 0.23146496815286624,
+          "recall": 0.8990598713508164,
+          "f1": 0.3681491236956742,
+          "mcc": 0.11748302535199152,
+          "tp": 1817.0,
+          "fp": 6033.0,
+          "fn": 204.0,
+          "tn": 1649.0,
+          "lockedFpr": 0.7853423587607394
+        }
+      },
+      {
+        "seed": 123,
+        "checkpointSha256": "59021b629a42c34f92c495f011d6c251833ccf902d78f6ac6e64e34cc8642428",
+        "metrics": {
+          "auroc": 0.8760809598667261,
+          "auprc": 0.8544592145647386,
+          "r_at_1fpr": 0.7263730826323602,
+          "brier": 0.3239512722813219,
+          "ece": 0.40583581464954654,
+          "threshold": 0.22466637194156647,
+          "accuracy": 0.39709368236627846,
+          "precision": 0.24408501537227642,
+          "recall": 0.9035131123206334,
+          "f1": 0.3843401389181225,
+          "mcc": 0.16175712797526126,
+          "tp": 1826.0,
+          "fp": 5655.0,
+          "fn": 195.0,
+          "tn": 2027.0,
+          "lockedFpr": 0.7361364228065608
+        }
+      }
+    ]
+  },
+  "usesRegistrationDates": false,
+  "registration": null
+}

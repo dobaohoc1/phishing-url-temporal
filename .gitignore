@@ -1,0 +1,48 @@
+# Moi truong va tep tao trong khi chay
+.venv/
+venv/
+.runtime/
+.build/
+__pycache__/
+*.py[cod]
+*.class
+*.log
+/java/out/
+
+# Thong tin xac thuc
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# Tep huong dan cong cu
+AGENT*.md
+agents/
+.claude/
+.codex/
+.opencode/
+opencode.json
+
+# Du lieu goc va trong so chi de tai xuong hoac chay cuc bo
+/data/raw/phishtank.csv
+/data/processed/dataset.csv
+/cuoiki/data/processed/dataset.csv
+/cuoiki/data/processed/smoke.csv
+/cuoiki/data/external/phishtank.csv.gz
+/cuoiki/runs/main_*/test_predictions.csv
+/cuoiki/runs/ablation_*/test_predictions.csv
+/cuoiki/runs/full_*/test_predictions.csv
+/cuoiki/runs/pilot_*/test_predictions.csv
+*.pt
+*.pth
+*.safetensors
+
+# Tai lieu nop rieng
+*.md
+*.pptx
+*.docx
+*.pdf

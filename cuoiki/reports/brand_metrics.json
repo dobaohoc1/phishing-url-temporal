@@ -1,0 +1,395 @@
+{
+  "dataset": {
+    "dataset_version": "v1-2026-11-17",
+    "sources": [
+      "http://data.phishtank.com/data/online-valid.csv",
+      "https://tranco-list.eu/top-1m.csv.zip (top 60k)"
+    ],
+    "license_note": "PhishTank (Cisco Talos) + Tranco; chi dung hoc thuat offline",
+    "terms_url": "https://phishtank.org/developer_info.php",
+    "build_date": "2026-11-17",
+    "schema": "url,label,verification_time (label: 1=phish PhishTank verified, 0=benign Tranco)",
+    "rows_phish": 67844,
+    "rows_benign": 60000,
+    "rows_total": 127844,
+    "quality": {
+      "dup_url_exact": 9,
+      "phish_ratio": 0.5307,
+      "time_min": "2011-02-19T00:05:43+00:00",
+      "time_max": "2026-10-11T08:11:34+00:00"
+    },
+    "checksums": {
+      "sha256_phishtank": "4405ee6797ae485963e2a668b782f10668175bc0e10dc63992bed1561fec3263",
+      "sha256_dataset": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67"
+    }
+  },
+  "dataSha256": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67",
+  "rawSha256": "4405ee6797ae485963e2a668b782f10668175bc0e10dc63992bed1561fec3263",
+  "codeSha256": "308c4a036b8e01facb64f0788b236a37bcf2f2da51f2d4eef3a54425747cf1f3",
+  "labelConfig": {
+    "minSupport": 20,
+    "maxBrands": 12,
+    "labels": 7,
+    "vocabularyFitOn": "train"
+  },
+  "split": {
+    "train": {
+      "rows": 71082,
+      "start": "2011-02-19T00:05:43+00:00",
+      "end": "2026-05-12T21:12:36+00:00",
+      "domains": 44351,
+      "annotated": 960,
+      "phishingDomains": 4431,
+      "multiLabel": 21,
+      "withKnownLabel": 776
+    },
+    "valid": {
+      "rows": 13968,
+      "start": "2026-05-12T21:32:41+00:00",
+      "end": "2026-07-22T00:05:19+00:00",
+      "domains": 13469,
+      "annotated": 1382,
+      "phishingDomains": 4128,
+      "multiLabel": 0,
+      "withKnownLabel": 1113
+    },
+    "test": {
+      "rows": 14145,
+      "start": "2026-07-22T00:05:20+00:00",
+      "end": "2026-10-11T07:31:20+00:00",
+      "domains": 13392,
+      "annotated": 2089,
+      "phishingDomains": 4383,
+      "multiLabel": 0,
+      "withKnownLabel": 1438
+    }
+  },
+  "cuts": [
+    71082,
+    86314
+  ],
+  "strictCuts": [
+    71082,
+    86351
+  ],
+  "dedup": 26297,
+  "dropped": 2352,
+  "keyword": {
+    "seed": null,
+    "microAp": 0.8879376214198793,
+    "microF1": 0.9343657817109144,
+    "macroAp": 0.2813836365551546,
+    "macroF1": 0.35668032426424695,
+    "supportedBrands": 7,
+    "multiLabelTest": {
+      "n": 0,
+      "exactMatch": null,
+      "jaccard": null,
+      "cases": []
+    },
+    "perBrand": [
+      {
+        "brand": "allegro",
+        "trainSupport": 394,
+        "validationSupport": 959,
+        "support": 1234,
+        "threshold": 0.5,
+        "ap": 0.9953565523817356,
+        "f1": 0.9942950285248574
+      },
+      {
+        "brand": "internal revenue service",
+        "trainSupport": 177,
+        "validationSupport": 46,
+        "support": 55,
+        "threshold": 0.5,
+        "ap": 0.19780843378737106,
+        "f1": 0.37333333333333335
+      },
+      {
+        "brand": "bradesco",
+        "trainSupport": 77,
+        "validationSupport": 44,
+        "support": 55,
+        "threshold": 0.5,
+        "ap": 0.4514238753109026,
+        "f1": 0.6172839506172839
+      },
+      {
+        "brand": "microsoft",
+        "trainSupport": 67,
+        "validationSupport": 13,
+        "support": 20,
+        "threshold": 0.5,
+        "ap": 0.15813786500718047,
+        "f1": 0.2608695652173913
+      },
+      {
+        "brand": "optus",
+        "trainSupport": 37,
+        "validationSupport": 7,
+        "support": 2,
+        "threshold": 0.5,
+        "ap": 0.0009573958831977022,
+        "f1": 0
+      },
+      {
+        "brand": "facebook",
+        "trainSupport": 34,
+        "validationSupport": 7,
+        "support": 16,
+        "threshold": 0.5,
+        "ap": 0.06968046912398276,
+        "f1": 0.11764705882352941
+      },
+      {
+        "brand": "netflix",
+        "trainSupport": 25,
+        "validationSupport": 37,
+        "support": 56,
+        "threshold": 0.5,
+        "ap": 0.09632086439171168,
+        "f1": 0.13333333333333333
+      }
+    ]
+  },
+  "learned": [
+    {
+      "seed": 42,
+      "microAp": 0.9618728182719439,
+      "microF1": 0.8942048517520216,
+      "macroAp": 0.4390030400620431,
+      "macroF1": 0.4034522008523033,
+      "supportedBrands": 7,
+      "multiLabelTest": {
+        "n": 0,
+        "exactMatch": null,
+        "jaccard": null,
+        "cases": []
+      },
+      "perBrand": [
+        {
+          "brand": "allegro",
+          "trainSupport": 394,
+          "validationSupport": 959,
+          "support": 1234,
+          "threshold": 0.5,
+          "ap": 0.9999036166189889,
+          "f1": 0.994704684317719
+        },
+        {
+          "brand": "internal revenue service",
+          "trainSupport": 177,
+          "validationSupport": 46,
+          "support": 55,
+          "threshold": 0.5,
+          "ap": 0.2910822590968853,
+          "f1": 0.3310344827586207
+        },
+        {
+          "brand": "bradesco",
+          "trainSupport": 77,
+          "validationSupport": 44,
+          "support": 55,
+          "threshold": 0.15000000000000002,
+          "ap": 0.9067294348597617,
+          "f1": 0.9074074074074074
+        },
+        {
+          "brand": "microsoft",
+          "trainSupport": 67,
+          "validationSupport": 13,
+          "support": 20,
+          "threshold": 0.45,
+          "ap": 0.13437011477445962,
+          "f1": 0
+        },
+        {
+          "brand": "optus",
+          "trainSupport": 37,
+          "validationSupport": 7,
+          "support": 2,
+          "threshold": 0.2,
+          "ap": 0.003937939551703482,
+          "f1": 0
+        },
+        {
+          "brand": "facebook",
+          "trainSupport": 34,
+          "validationSupport": 7,
+          "support": 16,
+          "threshold": 0.5,
+          "ap": 0.43890156076209463,
+          "f1": 0.3157894736842105
+        },
+        {
+          "brand": "netflix",
+          "trainSupport": 25,
+          "validationSupport": 37,
+          "support": 56,
+          "threshold": 0.15000000000000002,
+          "ap": 0.29809635477040786,
+          "f1": 0.27522935779816515
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "microAp": 0.9613925096566968,
+      "microF1": 0.8833828873472085,
+      "macroAp": 0.4380909388910411,
+      "macroF1": 0.418944984362411,
+      "supportedBrands": 7,
+      "multiLabelTest": {
+        "n": 0,
+        "exactMatch": null,
+        "jaccard": null,
+        "cases": []
+      },
+      "perBrand": [
+        {
+          "brand": "allegro",
+          "trainSupport": 394,
+          "validationSupport": 959,
+          "support": 1234,
+          "threshold": 0.5,
+          "ap": 0.9999040931062377,
+          "f1": 0.994704684317719
+        },
+        {
+          "brand": "internal revenue service",
+          "trainSupport": 177,
+          "validationSupport": 46,
+          "support": 55,
+          "threshold": 0.45,
+          "ap": 0.29263960862123656,
+          "f1": 0.31137724550898205
+        },
+        {
+          "brand": "bradesco",
+          "trainSupport": 77,
+          "validationSupport": 44,
+          "support": 55,
+          "threshold": 0.15000000000000002,
+          "ap": 0.905829945883946,
+          "f1": 0.8909090909090909
+        },
+        {
+          "brand": "microsoft",
+          "trainSupport": 67,
+          "validationSupport": 13,
+          "support": 20,
+          "threshold": 0.4,
+          "ap": 0.13250096513281406,
+          "f1": 0
+        },
+        {
+          "brand": "optus",
+          "trainSupport": 37,
+          "validationSupport": 7,
+          "support": 2,
+          "threshold": 0.2,
+          "ap": 0.003945897607869439,
+          "f1": 0
+        },
+        {
+          "brand": "facebook",
+          "trainSupport": 34,
+          "validationSupport": 7,
+          "support": 16,
+          "threshold": 0.15000000000000002,
+          "ap": 0.4319445181258682,
+          "f1": 0.45714285714285713
+        },
+        {
+          "brand": "netflix",
+          "trainSupport": 25,
+          "validationSupport": 37,
+          "support": 56,
+          "threshold": 0.1,
+          "ap": 0.2998715437593157,
+          "f1": 0.27848101265822783
+        }
+      ]
+    },
+    {
+      "seed": 123,
+      "microAp": 0.9618570236506109,
+      "microF1": 0.8743914313534566,
+      "macroAp": 0.4384206676596358,
+      "macroF1": 0.46536708875472227,
+      "supportedBrands": 7,
+      "multiLabelTest": {
+        "n": 0,
+        "exactMatch": null,
+        "jaccard": null,
+        "cases": []
+      },
+      "perBrand": [
+        {
+          "brand": "allegro",
+          "trainSupport": 394,
+          "validationSupport": 959,
+          "support": 1234,
+          "threshold": 0.5,
+          "ap": 0.9999035282078912,
+          "f1": 0.994299674267101
+        },
+        {
+          "brand": "internal revenue service",
+          "trainSupport": 177,
+          "validationSupport": 46,
+          "support": 55,
+          "threshold": 0.4,
+          "ap": 0.2889781894965255,
+          "f1": 0.30392156862745096
+        },
+        {
+          "brand": "bradesco",
+          "trainSupport": 77,
+          "validationSupport": 44,
+          "support": 55,
+          "threshold": 0.2,
+          "ap": 0.9057295570876972,
+          "f1": 0.8761904761904762
+        },
+        {
+          "brand": "microsoft",
+          "trainSupport": 67,
+          "validationSupport": 13,
+          "support": 20,
+          "threshold": 0.35000000000000003,
+          "ap": 0.13055104096350192,
+          "f1": 0.25806451612903225
+        },
+        {
+          "brand": "optus",
+          "trainSupport": 37,
+          "validationSupport": 7,
+          "support": 2,
+          "threshold": 0.15000000000000002,
+          "ap": 0.003924162257495591,
+          "f1": 0
+        },
+        {
+          "brand": "facebook",
+          "trainSupport": 34,
+          "validationSupport": 7,
+          "support": 16,
+          "threshold": 0.15000000000000002,
+          "ap": 0.4371976439765705,
+          "f1": 0.5405405405405406
+        },
+        {
+          "brand": "netflix",
+          "trainSupport": 25,
+          "validationSupport": 37,
+          "support": 56,
+          "threshold": 0.1,
+          "ap": 0.30266055162776834,
+          "f1": 0.2845528455284553
+        }
+      ]
+    }
+  ]
+}

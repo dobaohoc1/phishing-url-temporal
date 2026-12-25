@@ -1,0 +1,734 @@
+{
+  "dataSha256": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67",
+  "configSha256": "60ff88d5d9f190e92581a64e7419ef88605a77710ee5a23595f3d383bde48fb0",
+  "paperReference": {
+    "doi": "10.1093/cybsec/tyag020",
+    "cdaStartInclusive": "2023-07-05T00:00:00+00:00",
+    "cdaEndExclusive": "2024-05-24T00:00:00+00:00",
+    "cdaDomains": 15126,
+    "lifetimeDomains": 14112,
+    "lifetimeMeanDays": 8.6,
+    "lifetimeMedianDays": 1,
+    "vtFlagged": 12206,
+    "gsbApiFlagged": 3012
+  },
+  "test": {
+    "urls": 14145,
+    "phishingDomains": 4383,
+    "crossSplitDomainOverlap": 0,
+    "validationEnd": "2026-07-22T00:05:19+00:00",
+    "start": "2026-07-22T00:05:20+00:00",
+    "end": "2026-10-11T07:31:20+00:00"
+  },
+  "cacheSha256": {
+    "cda": null,
+    "registration": null,
+    "pdns": null,
+    "providers": null
+  },
+  "cda": {
+    "domainsInPaperWindow": 0,
+    "overlapWithPhishingTest": 0,
+    "eligibleTestDomains": 0
+  },
+  "registrationAgeAtFirstTestVerification": {
+    "domains": 0,
+    "meanDays": null,
+    "medianDays": null
+  },
+  "pdnsObservedLifetimeInCda": {
+    "domains": 0,
+    "meanDays": null,
+    "medianDays": null
+  },
+  "providerCoverage": {
+    "vt_engine": {
+      "noEligibleRecord": 4383,
+      "flagged": 0,
+      "clean": 0,
+      "partly_unsafe": 0,
+      "unavailable": 0,
+      "conflict": 0
+    },
+    "gsb_api": {
+      "noEligibleRecord": 4383,
+      "flagged": 0,
+      "clean": 0,
+      "partly_unsafe": 0,
+      "unavailable": 0,
+      "conflict": 0
+    },
+    "gsb_transparency": {
+      "noEligibleRecord": 4383,
+      "flagged": 0,
+      "clean": 0,
+      "partly_unsafe": 0,
+      "unavailable": 0,
+      "conflict": 0
+    },
+    "gsb_via_vt": {
+      "noEligibleRecord": 4383,
+      "flagged": 0,
+      "clean": 0,
+      "partly_unsafe": 0,
+      "unavailable": 0,
+      "conflict": 0
+    }
+  },
+  "runs": [
+    {
+      "model": "hybrid",
+      "seed": 42,
+      "predictionsSha256": "7b4a0e809a360af99f09e2579ebd38a4c4395e2130e22c23c45ce75ec296d7a7",
+      "validationThreshold": 0.11147180199623108,
+      "domainRecall": {
+        "allPhishing": {
+          "domains": 4383,
+          "detected": 4028,
+          "recall": 0.919005247547342
+        },
+        "phishTankInPaperWindow": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "cdaEligible": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAge0To30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAgeOver30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeAtMost1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeOver1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        }
+      },
+      "pairedProviderRecall": {
+        "vt_engine": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_api": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_transparency": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_via_vt": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        }
+      }
+    },
+    {
+      "model": "hybrid",
+      "seed": 7,
+      "predictionsSha256": "ebe1d92b80a9e3cb3875d5eee0b30b55fd935f0cbadef5d01d2f5eb31f68b12e",
+      "validationThreshold": 0.1395667940378189,
+      "domainRecall": {
+        "allPhishing": {
+          "domains": 4383,
+          "detected": 4007,
+          "recall": 0.9142140086698608
+        },
+        "phishTankInPaperWindow": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "cdaEligible": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAge0To30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAgeOver30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeAtMost1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeOver1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        }
+      },
+      "pairedProviderRecall": {
+        "vt_engine": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_api": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_transparency": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_via_vt": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        }
+      }
+    },
+    {
+      "model": "hybrid",
+      "seed": 123,
+      "predictionsSha256": "f5268440ada2be52d69d52f9b4b4b24a680494cefb6888a9df8a5aeeaab5d3d1",
+      "validationThreshold": 0.10296419262886047,
+      "domainRecall": {
+        "allPhishing": {
+          "domains": 4383,
+          "detected": 4026,
+          "recall": 0.91854893908282
+        },
+        "phishTankInPaperWindow": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "cdaEligible": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAge0To30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAgeOver30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeAtMost1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeOver1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        }
+      },
+      "pairedProviderRecall": {
+        "vt_engine": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_api": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_transparency": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_via_vt": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        }
+      }
+    },
+    {
+      "model": "patch_transformer",
+      "seed": 42,
+      "predictionsSha256": "9860dae8c9db1e1402d270b616525f13082ce05f4da8d12954e39214a5eccb0a",
+      "validationThreshold": 0.32443010807037354,
+      "domainRecall": {
+        "allPhishing": {
+          "domains": 4383,
+          "detected": 3919,
+          "recall": 0.8941364362308921
+        },
+        "phishTankInPaperWindow": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "cdaEligible": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAge0To30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAgeOver30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeAtMost1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeOver1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        }
+      },
+      "pairedProviderRecall": {
+        "vt_engine": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_api": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_transparency": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_via_vt": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        }
+      }
+    },
+    {
+      "model": "patch_transformer",
+      "seed": 7,
+      "predictionsSha256": "1ece81d47499ae670d3b404d34278eef6f4aaae8ae320c868bacd57238e9f892",
+      "validationThreshold": 0.14275918900966644,
+      "domainRecall": {
+        "allPhishing": {
+          "domains": 4383,
+          "detected": 3910,
+          "recall": 0.892083048140543
+        },
+        "phishTankInPaperWindow": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "cdaEligible": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAge0To30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAgeOver30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeAtMost1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeOver1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        }
+      },
+      "pairedProviderRecall": {
+        "vt_engine": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_api": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_transparency": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_via_vt": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        }
+      }
+    },
+    {
+      "model": "patch_transformer",
+      "seed": 123,
+      "predictionsSha256": "611c2a078258d2eaee61af712e7c9f89e7041da2f707a139bb40f788979c2872",
+      "validationThreshold": 0.22466637194156647,
+      "domainRecall": {
+        "allPhishing": {
+          "domains": 4383,
+          "detected": 3902,
+          "recall": 0.890257814282455
+        },
+        "phishTankInPaperWindow": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "cdaEligible": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAge0To30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "registrationAgeOver30Days": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeAtMost1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        },
+        "pdnsLifetimeOver1Day": {
+          "domains": 0,
+          "detected": 0,
+          "recall": null
+        }
+      },
+      "pairedProviderRecall": {
+        "vt_engine": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_api": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_transparency": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        },
+        "gsb_via_vt": {
+          "model": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "provider": {
+            "domains": 0,
+            "detected": 0,
+            "recall": null
+          },
+          "bothDetected": 0,
+          "modelOnly": 0,
+          "providerOnly": 0,
+          "neither": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dataset_version": "v1-2026-11-17",
+  "sources": ["http://data.phishtank.com/data/online-valid.csv", "https://tranco-list.eu/top-1m.csv.zip (top 60k)"],
+  "license_note": "PhishTank (Cisco Talos) + Tranco; chi dung hoc thuat offline",
+  "terms_url": "https://phishtank.org/developer_info.php",
+  "build_date": "2026-11-17",
+  "schema": "url,label,verification_time (label: 1=phish PhishTank verified, 0=benign Tranco)",
+  "rows_phish": 67844,
+  "rows_benign": 60000,
+  "rows_total": 127844,
+  "quality": {
+    "dup_url_exact": 9,
+    "phish_ratio": 0.5307,
+    "time_min": "2011-02-19T00:05:43+00:00",
+    "time_max": "2026-10-11T08:11:34+00:00"
+  },
+  "checksums": {
+    "sha256_phishtank": "4405ee6797ae485963e2a668b782f10668175bc0e10dc63992bed1561fec3263",
+    "sha256_dataset": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "model": "charcnn",
+    "seed": 42,
+    "config": "configs/base.yaml",
+    "config_sha256": "60ff88d5d9f190e92581a64e7419ef88605a77710ee5a23595f3d383bde48fb0",
+    "data_sha256": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67",
+    "source_manifest": {
+      "dataset_version": "v1-2026-11-17",
+      "sources": [
+        "http://data.phishtank.com/data/online-valid.csv",
+        "https://tranco-list.eu/top-1m.csv.zip (top 60k)"
+      ],
+      "license_note": "PhishTank (Cisco Talos) + Tranco; chi dung hoc thuat offline",
+      "terms_url": "https://phishtank.org/developer_info.php",
+      "build_date": "2026-11-17",
+      "schema": "url,label,verification_time (label: 1=phish PhishTank verified, 0=benign Tranco)",
+      "rows_phish": 67844,
+      "rows_benign": 60000,
+      "rows_total": 127844,
+      "quality": {
+        "dup_url_exact": 9,
+        "phish_ratio": 0.5307,
+        "time_min": "2011-02-19T00:05:43+00:00",
+        "time_max": "2026-10-11T08:11:34+00:00"
+      },
+      "checksums": {
+        "sha256_phishtank": "4405ee6797ae485963e2a668b782f10668175bc0e10dc63992bed1561fec3263",
+        "sha256_dataset": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67"
+      }
+    },
+    "variant": "full",
+    "epochs_requested": 3,
+    "limit": null,
+    "data": "data/processed/dataset.csv",
+    "n_train": 71082,
+    "n_valid": 13968,
+    "n_test": 14145,
+    "dedup_removed": 26297,
+    "group_dropped": 2352,
+    "vocab_size": 68,
+    "lex_dim": 20,
+    "max_len": 200,
+    "threshold_at_1fpr": 0.18663300573825836,
+    "params": 55297,
+    "train_seconds": 11.23,
+    "inference_seconds": 0.2413,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "torch_version": "2.14.1+cu130",
+    "deterministic_strict": true,
+    "validation_fpr_at_threshold": 0.009947587977323778,
+    "model_bytes": 224864
+  },
+  "test": {
+    "auroc": 0.9863087658051745,
+    "auprc": 0.9840129740092469,
+    "r_at_1fpr": 0.913272266614695,
+    "brier": 0.04477730765938759,
+    "ece": 0.04519749013216525,
+    "threshold": 0.18663300573825836,
+    "accuracy": 0.9617532697066101,
+    "precision": 0.9823455233291298,
+    "recall": 0.9109335412200351,
+    "f1": 0.9452927495196684,
+    "mcc": 0.9174980336021463,
+    "tp": 4674.0,
+    "fp": 84.0,
+    "fn": 457.0,
+    "tn": 8930.0,
+    "temperature": 1.4600000000000004,
+    "ece_raw": 0.054933701513442616,
+    "brier_raw": 0.04747406765818596,
+    "ece_cal": 0.04519749013216525,
+    "brier_cal": 0.04477730765938759,
+    "bootstrap_auroc_ci": [
+      0.9843839857445346,
+      0.9882848413029826
+    ],
+    "bootstrap_auprc_ci": [
+      0.9820534079727931,
+      0.9859771073129633
+    ]
+  },
+  "drift": [
+    {
+      "bucket": "0",
+      "start": "2026-07-22T00:05:20+00:00",
+      "end": "2026-08-07T23:42:26+00:00",
+      "n": 4715,
+      "pos_rate": 0.271049827337265,
+      "auroc": 0.9871685419145331,
+      "auprc": 0.9794013539166085,
+      "r_at_1fpr": 0.9123630672926447,
+      "f1": 0.9387920551276855
+    },
+    {
+      "bucket": "1",
+      "start": "2026-08-07T23:42:26+00:00",
+      "end": "2026-09-08T20:11:44+00:00",
+      "n": 4715,
+      "pos_rate": 0.3917285203933716,
+      "auroc": 0.9858200451710679,
+      "auprc": 0.984693773067818,
+      "r_at_1fpr": 0.9112073632918246,
+      "f1": 0.9458017410839652
+    },
+    {
+      "bucket": "2",
+      "start": "2026-09-08T20:11:44+00:00",
+      "end": "2026-10-11T07:31:20+00:00",
+      "n": 4715,
+      "pos_rate": 0.4254506826400757,
+      "auroc": 0.9861397718987739,
+      "auprc": 0.986872562892248,
+      "r_at_1fpr": 0.9152542372881356,
+      "f1": 0.948976948976949
+    }
+  ],
+  "history": [
+    {
+      "auroc": 0.9794512339812367,
+      "auprc": 0.9716513805540654,
+      "r_at_1fpr": 0.8421736306559862,
+      "loss": 0.1392163896597732,
+      "epoch": 1
+    },
+    {
+      "auroc": 0.9876010092946002,
+      "auprc": 0.9838075305367133,
+      "r_at_1fpr": 0.9121021866204806,
+      "loss": 0.06371581992735313,
+      "epoch": 2
+    },
+    {
+      "auroc": 0.9892836841397261,
+      "auprc": 0.9864273209141206,
+      "r_at_1fpr": 0.9294219528036372,
+      "loss": 0.048978266856692584,
+      "epoch": 3
+    }
+  ]
+}

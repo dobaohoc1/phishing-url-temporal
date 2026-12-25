@@ -1,0 +1,183 @@
+{
+  "sources": {
+    "phish": {
+      "source": "https://data.phishtank.com/data/online-valid.csv.gz",
+      "finalSource": "https://cdn.phishtank.com/datadumps/verified_online.csv.gz",
+      "downloadedAt": "2026-12-07T05:23:19.157Z",
+      "lastModified": "Mon, 07 Dec 2026 05:22:01 GMT",
+      "etag": "\"b8ab6a226019c519f039574dde310489\"",
+      "terms": "https://phishtank.org/developer_info.php",
+      "sha256": "cc9de929143433f6fef89ca54d6e500aec9125973a6b67d21e6974f98965b576"
+    },
+    "benign": {
+      "source": "https://tranco-list.eu/top-1m.csv.zip",
+      "finalSource": "https://tranco-list.eu/download/daily/top-1m.csv.zip",
+      "downloadedAt": "2026-12-07T05:22:39.705Z",
+      "lastModified": "Sun, 06 Dec 2026 22:20:49 GMT",
+      "etag": "\"18eeca394588f86a-937695\"",
+      "terms": "https://tranco-list.eu/",
+      "sha256": "b36f0303c743b0d5ede62d3aedf4deb01c664c1059481bc7a31bf77702d41792"
+    }
+  },
+  "cutoff": "2026-10-11T08:11:34+00:00",
+  "counts": {
+    "feedRows": 41986,
+    "afterCutoff": 3642,
+    "oldDomains": 1356,
+    "duplicates": 265
+  },
+  "phish": {
+    "urls": 2021,
+    "domains": 1872,
+    "start": "2026-10-11T13:11:30+00:00",
+    "end": "2026-12-07T04:02:17+00:00"
+  },
+  "benign": {
+    "urls": 7682,
+    "domains": 7682,
+    "timeBasis": "Tranco snapshot date",
+    "rootTrailingSlash": true
+  },
+  "overlapWithOriginal": 0,
+  "overlapAcrossClasses": 0,
+  "runs": {
+    "hybrid": [
+      {
+        "seed": 42,
+        "checkpointSha256": "40a14ef4b27d6f806d83acf6aa5cf197409fbd5f41bbd6a3eebc792e2249b00a",
+        "metrics": {
+          "auroc": 0.982108648052517,
+          "auprc": 0.970493929084379,
+          "r_at_1fpr": 0.9188520534388916,
+          "brier": 0.01996935508907633,
+          "ece": 0.01112910057986748,
+          "threshold": 0.11147180199623108,
+          "accuracy": 0.9702153972998042,
+          "precision": 0.925343811394892,
+          "recall": 0.9322117763483424,
+          "f1": 0.9287650973625832,
+          "mcc": 0.9099467765063489,
+          "tp": 1884.0,
+          "fp": 152.0,
+          "fn": 137.0,
+          "tn": 7530.0,
+          "lockedFpr": 0.01978651392866441
+        }
+      },
+      {
+        "seed": 7,
+        "checkpointSha256": "e435524832d20251acb0b188bc947d14605cc073438d25b3e379c51ed62406d9",
+        "metrics": {
+          "auroc": 0.9816173860999469,
+          "auprc": 0.9703056006753017,
+          "r_at_1fpr": 0.9193468579910935,
+          "brier": 0.019476792777857663,
+          "ece": 0.009802059412256333,
+          "threshold": 0.1395667940378189,
+          "accuracy": 0.9719674327527569,
+          "precision": 0.9387857501254391,
+          "recall": 0.925779317169718,
+          "f1": 0.9322371699053315,
+          "mcc": 0.9146021069714126,
+          "tp": 1871.0,
+          "fp": 122.0,
+          "fn": 150.0,
+          "tn": 7560.0,
+          "lockedFpr": 0.015881280916428014
+        }
+      },
+      {
+        "seed": 123,
+        "checkpointSha256": "84110b63a2e3ff98147a450999f6831848ea8716424e6244df1e81a0424530cd",
+        "metrics": {
+          "auroc": 0.9819042078483139,
+          "auprc": 0.9713358901864688,
+          "r_at_1fpr": 0.9223156853043047,
+          "brier": 0.021402837091592592,
+          "ece": 0.016840686628946864,
+          "threshold": 0.10296419262886047,
+          "accuracy": 0.9722766154797485,
+          "precision": 0.9384384384384384,
+          "recall": 0.9277585353785255,
+          "f1": 0.9330679273451108,
+          "mcc": 0.9156102077859547,
+          "tp": 1875.0,
+          "fp": 123.0,
+          "fn": 146.0,
+          "tn": 7559.0,
+          "lockedFpr": 0.016011455350169228
+        }
+      }
+    ],
+    "patch_transformer": [
+      {
+        "seed": 42,
+        "checkpointSha256": "a383e3a6051202d875dfab39c0f992fc20ca6bd987552d8781bf77781ed79a8a",
+        "metrics": {
+          "auroc": 0.9763590732610892,
+          "auprc": 0.9615718398451114,
+          "r_at_1fpr": 0.8906481939633845,
+          "brier": 0.025534589992162324,
+          "ece": 0.011450117324547735,
+          "threshold": 0.32443010807037354,
+          "accuracy": 0.9658868391219211,
+          "precision": 0.9289340101522843,
+          "recall": 0.9054923305294409,
+          "f1": 0.9170633926334252,
+          "mcc": 0.8957111171165224,
+          "tp": 1830.0,
+          "fp": 140.0,
+          "fn": 191.0,
+          "tn": 7542.0,
+          "lockedFpr": 0.01822442072376985
+        }
+      },
+      {
+        "seed": 7,
+        "checkpointSha256": "9568bc27bcfbeb970345ac4d249b7bacc8d9efe30a6c4ee9de9fb41fe35e536d",
+        "metrics": {
+          "auroc": 0.9779913421441437,
+          "auprc": 0.9628683012170363,
+          "r_at_1fpr": 0.8881741712023751,
+          "brier": 0.02605847614718409,
+          "ece": 0.01912459748743656,
+          "threshold": 0.14275918900966644,
+          "accuracy": 0.9653715345769349,
+          "precision": 0.9322729604925603,
+          "recall": 0.8990598713508164,
+          "f1": 0.9153652392947104,
+          "mcc": 0.8938392688646313,
+          "tp": 1817.0,
+          "fp": 132.0,
+          "fn": 204.0,
+          "tn": 7550.0,
+          "lockedFpr": 0.017183025253840144
+        }
+      },
+      {
+        "seed": 123,
+        "checkpointSha256": "59021b629a42c34f92c495f011d6c251833ccf902d78f6ac6e64e34cc8642428",
+        "metrics": {
+          "auroc": 0.9774839452605233,
+          "auprc": 0.9625430673496593,
+          "r_at_1fpr": 0.8931222167243938,
+          "brier": 0.024789241196328252,
+          "ece": 0.008360717252158317,
+          "threshold": 0.22466637194156647,
+          "accuracy": 0.9667113263938988,
+          "precision": 0.9344933469805528,
+          "recall": 0.9035131123206334,
+          "f1": 0.9187421383647799,
+          "mcc": 0.8980194699755333,
+          "tp": 1826.0,
+          "fp": 128.0,
+          "fn": 195.0,
+          "tn": 7554.0,
+          "lockedFpr": 0.016662327518875295
+        }
+      }
+    ]
+  },
+  "usesRegistrationDates": false,
+  "registration": null
+}

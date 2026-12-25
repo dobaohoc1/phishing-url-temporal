@@ -1,0 +1,48 @@
+{
+  "model": "rule",
+  "train": 71082,
+  "validation": 13968,
+  "test": 14145,
+  "dataset": {
+    "dataset_version": "v1-2026-11-17",
+    "sources": [
+      "http://data.phishtank.com/data/online-valid.csv",
+      "https://tranco-list.eu/top-1m.csv.zip (top 60k)"
+    ],
+    "license_note": "PhishTank (Cisco Talos) + Tranco; chi dung hoc thuat offline",
+    "terms_url": "https://phishtank.org/developer_info.php",
+    "build_date": "2026-11-17",
+    "schema": "url,label,verification_time (label: 1=phish PhishTank verified, 0=benign Tranco)",
+    "rows_phish": 67844,
+    "rows_benign": 60000,
+    "rows_total": 127844,
+    "quality": {
+      "dup_url_exact": 9,
+      "phish_ratio": 0.5307,
+      "time_min": "2011-02-19T00:05:43+00:00",
+      "time_max": "2026-10-11T08:11:34+00:00"
+    },
+    "checksums": {
+      "sha256_phishtank": "4405ee6797ae485963e2a668b782f10668175bc0e10dc63992bed1561fec3263",
+      "sha256_dataset": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67"
+    }
+  },
+  "dataSha256": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67",
+  "javaReferenceSha256": "87007fc889b76cc27cc93ee228bf0ce44401ab73c42eedff3158b1fc10e618d1",
+  "scriptSha256": "a271dc9d6999f71bcb5bcd3a74831f629610cb9914e02e00081204bb80199eaf",
+  "threshold": 2.5,
+  "validationFpr": 0.00010696331158412665,
+  "metrics": {
+    "auprc": 0.5896406033436312,
+    "auroc": 0.6919815867536573,
+    "recallAt1": 0.04833365815630481,
+    "precision": 1,
+    "recall": 0.04833365815630481,
+    "fpr": 0,
+    "f1": 0.0922104480386689,
+    "tp": 248,
+    "fp": 0,
+    "fn": 4883,
+    "tn": 9014
+  }
+}

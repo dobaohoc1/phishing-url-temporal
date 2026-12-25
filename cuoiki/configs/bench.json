@@ -1,0 +1,44 @@
+{
+  "study": "bench",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "models": [
+    "hybrid",
+    "mlp",
+    "tcn",
+    "tara",
+    "urlmlm"
+  ],
+  "max_len": 200,
+  "epochs": 3,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 256,
+  "validation": [
+    0.45,
+    0.25
+  ],
+  "fpr": 0.01,
+  "benign_augmentation": [
+    "/about",
+    "/contact",
+    "/products/",
+    "/docs/index.html",
+    "/search?q=help",
+    "/news/",
+    "/index.html",
+    "/help/faq"
+  ],
+  "augment_mod": 4,
+  "source_fraction": 0.25,
+  "bootstraps": 2000,
+  "stress_path": "/support/guide",
+  "reserve_benign": 10000,
+  "device": "cuda",
+  "description": "PhishTank + Tranco offline, strict; đối chứng điều chỉnh theo dữ liệu của đồ án",
+  "primary": "Hybrid minus TCN AP on temporal test, other comparisons exploratory",
+  "time_model": "Tranco timestamps simulated; no timestamp feature"
+}

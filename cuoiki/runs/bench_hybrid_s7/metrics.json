@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "source_manifest": {
+      "dataset_version": "v1-2026-11-17",
+      "sources": [
+        "http://data.phishtank.com/data/online-valid.csv",
+        "https://tranco-list.eu/top-1m.csv.zip (top 60k)"
+      ],
+      "license_note": "PhishTank (Cisco Talos) + Tranco; chi dung hoc thuat offline",
+      "terms_url": "https://phishtank.org/developer_info.php",
+      "build_date": "2026-11-17",
+      "schema": "url,label,verification_time (label: 1=phish PhishTank verified, 0=benign Tranco)",
+      "rows_phish": 67844,
+      "rows_benign": 60000,
+      "rows_total": 127844,
+      "quality": {
+        "dup_url_exact": 9,
+        "phish_ratio": 0.5307,
+        "time_min": "2011-02-19T00:05:43+00:00",
+        "time_max": "2026-10-11T08:11:34+00:00"
+      },
+      "checksums": {
+        "sha256_phishtank": "4405ee6797ae485963e2a668b782f10668175bc0e10dc63992bed1561fec3263",
+        "sha256_dataset": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67"
+      }
+    },
+    "data_sha256": "25b85625497ad04bd13d121684725e6c0693d45b135583d08826625cdf979f67",
+    "external": {
+      "snapshots": [
+        {
+          "source": "https://data.phishtank.com/data/online-valid.csv.gz",
+          "finalSource": "https://cdn.phishtank.com/datadumps/verified_online.csv.gz",
+          "downloadedAt": "2026-12-07T05:23:19.157Z",
+          "lastModified": "Mon, 07 Dec 2026 05:22:01 GMT",
+          "etag": "\"b8ab6a226019c519f039574dde310489\"",
+          "sha256": "cc9de929143433f6fef89ca54d6e500aec9125973a6b67d21e6974f98965b576"
+        },
+        {
+          "source": "https://tranco-list.eu/top-1m.csv.zip",
+          "finalSource": "https://tranco-list.eu/download/daily/top-1m.csv.zip",
+          "downloadedAt": "2026-12-07T05:22:39.705Z",
+          "lastModified": "Sun, 06 Dec 2026 22:20:49 GMT",
+          "etag": "\"18eeca394588f86a-937695\"",
+          "sha256": "b36f0303c743b0d5ede62d3aedf4deb01c664c1059481bc7a31bf77702d41792"
+        }
+      ],
+      "phish_dedup": 265,
+      "cutoff": "2026-10-11T08:11:34+00:00",
+      "phish": 2021,
+      "benign": 7682,
+      "reserve": 10000
+    },
+    "n_train": 71082,
+    "n_valid": 13968,
+    "n_test": 14145,
+    "dedup_removed": 26297,
+    "group_dropped": 2352,
+    "valid_dropped": 47,
+    "augmented": 10026,
+    "overlap": 0,
+    "periods": {
+      "train": [
+        "2011-02-19T00:05:43+00:00",
+        "2026-05-12T21:12:36+00:00"
+      ],
+      "select": [
+        "2026-05-12T21:32:41+00:00",
+        "2026-06-14T22:22:47+00:00"
+      ],
+      "cal": [
+        "2026-06-14T22:22:48+00:00",
+        "2026-07-01T09:32:48+00:00"
+      ],
+      "lock": [
+        "2026-07-01T09:52:42+00:00",
+        "2026-07-22T00:05:19+00:00"
+      ],
+      "test": [
+        "2026-07-22T00:05:20+00:00",
+        "2026-10-11T07:31:20+00:00"
+      ],
+      "external": [
+        "2026-10-11T13:11:30+00:00",
+        "2026-12-07T05:22:39.705Z"
+      ],
+      "reserve": [
+        "2026-12-07T05:22:39.705Z",
+        "2026-12-07T05:22:39.705Z"
+      ]
+    },
+    "sets": {
+      "train": {
+        "n": 81108,
+        "pos": 30955,
+        "domains": 44351
+      },
+      "select": {
+        "n": 6308,
+        "pos": 2198,
+        "domains": 6116
+      },
+      "cal": {
+        "n": 3452,
+        "pos": 1170,
+        "domains": 3357
+      },
+      "lock": {
+        "n": 4161,
+        "pos": 1208,
+        "domains": 3996
+      },
+      "test": {
+        "n": 14145,
+        "pos": 5131,
+        "domains": 13392
+      },
+      "external": {
+        "n": 9703,
+        "pos": 2021,
+        "domains": 9554
+      },
+      "reserve": {
+        "n": 10000,
+        "pos": 0,
+        "domains": 10000
+      }
+    },
+    "config_sha256": "2bc9b4236586da7545f9aa8330c13bb7336fc3d92651069914e7701cf0666362",
+    "config": {
+      "study": "bench",
+      "seeds": [
+        42,
+        7,
+        123
+      ],
+      "models": [
+        "hybrid",
+        "mlp",
+        "tcn",
+        "tara",
+        "urlmlm"
+      ],
+      "max_len": 200,
+      "epochs": 3,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 256,
+      "validation": [
+        0.45,
+        0.25
+      ],
+      "fpr": 0.01,
+      "benign_augmentation": [
+        "/about",
+        "/contact",
+        "/products/",
+        "/docs/index.html",
+        "/search?q=help",
+        "/news/",
+        "/index.html",
+        "/help/faq"
+      ],
+      "augment_mod": 4,
+      "source_fraction": 0.25,
+      "bootstraps": 2000,
+      "stress_path": "/support/guide",
+      "reserve_benign": 10000,
+      "device": "cuda",
+      "description": "PhishTank + Tranco offline, strict; đối chứng điều chỉnh theo dữ liệu của đồ án",
+      "primary": "Hybrid minus TCN AP on temporal test, other comparisons exploratory",
+      "time_model": "Tranco timestamps simulated; no timestamp feature"
+    },
+    "code_sha256": {
+      "scripts/benchmark_dl.py": "40632411b4460edd397bc89513ce91d2e6ad956218a9d0b994caa8f37c0b4c4b",
+      "src/phishing_dl/bench_models.py": "d57a2fcc1f44ac4a6b148fed0f355ed91211cf13a1c95eb6c534966bfbf5a6e4",
+      "src/phishing_dl/url_format.py": "144ec72c3dd104d997d40399ea7547eac1eb939c617c89bf398faf09034464c2",
+      "src/phishing_dl/metrics.py": "c886ef128a76ace3e6719997f72eec8edb42d1b7c3ffaaa48e2d60f53aeb8f57",
+      "src/phishing_dl/data.py": "95f28458b8ada2edf07095ab5f3f74e394aab11bc122aac41db4c3d15ce1561a",
+      "src/phishing_dl/models.py": "7382cc8a2e700db40b9b084dc7d07179f924ce6888aa1b98a6df19ee72eda3ac"
+    },
+    "started": "2026-12-14T16:04:11.744908+00:00",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.4",
+    "model": "hybrid",
+    "seed": 7,
+    "best_epoch": 3,
+    "training_seconds": 41.832857100002,
+    "inference_seconds": 0.7445563999935985,
+    "inference_repeats": [
+      0.7442802000005031,
+      0.744566000001214,
+      0.7445563999935985,
+      0.744581200000539,
+      0.7440904000031878
+    ],
+    "us_per_url": 52.63742665207483,
+    "model_bytes": 1301540,
+    "params": 323266,
+    "checkpoint_sha256": "898adda0eb2e5e8e3f1291ea01c67aebb0db8faafde0a6e17e2b67b6f303135f",
+    "platt": [
+      1.0022976387948281,
+      1.1627781678283466
+    ],
+    "threshold": 0.5723929722568528,
+    "predictions_sha256": {
+      "test": "cbb3da12406d4842b3f82760b9bfe1a7a1e71536dc84974a2dea16ae8cc3d35f",
+      "external": "7ce21f2824bb656d855b067ad4cecfd88d443950d18b9c0a71065274e488eef8"
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.10706447152253785,
+      "selection_ap": 0.9735877279670291
+    },
+    {
+      "epoch": 2,
+      "loss": 0.04777033279508495,
+      "selection_ap": 0.9774141904074395
+    },
+    {
+      "epoch": 3,
+      "loss": 0.04369030552820005,
+      "selection_ap": 0.9784079170630617
+    }
+  ],
+  "aux": {},
+  "lock": {
+    "auroc": 0.98862364684696,
+    "auprc": 0.9833345119713032,
+    "r_at_1fpr": 0.9246688741721855,
+    "brier": 0.025152094038948074,
+    "ece": 0.02899678601408317,
+    "threshold": 0.5723929722568528,
+    "accuracy": 0.9711607786589762,
+    "precision": 0.974694589877836,
+    "recall": 0.9246688741721855,
+    "f1": 0.9490229396771453,
+    "mcc": 0.9295619406825517,
+    "tp": 1117.0,
+    "fp": 29.0,
+    "fn": 91.0,
+    "tn": 2924.0,
+    "locked_fpr": 0.009820521503555706,
+    "r_at_01fpr": 0.8783112582781457
+  },
+  "test": {
+    "auroc": 0.9857508515414014,
+    "auprc": 0.9836615869021854,
+    "r_at_1fpr": 0.9089846033911518,
+    "brier": 0.03177593144113508,
+    "ece": 0.017151233886500385,
+    "threshold": 0.5723929722568528,
+    "accuracy": 0.9575821845174973,
+    "precision": 0.9887810140237324,
+    "recall": 0.8931982069771974,
+    "f1": 0.9385623592054064,
+    "mcc": 0.9090305322779472,
+    "tp": 4583.0,
+    "fp": 52.0,
+    "fn": 548.0,
+    "tn": 8962.0,
+    "locked_fpr": 0.005768804082538274,
+    "r_at_01fpr": 0.8700058468134867
+  },
+  "drift": [
+    {
+      "bucket": "0",
+      "start": "2026-07-22T00:05:20+00:00",
+      "end": "2026-08-07T23:42:26+00:00",
+      "n": 4715,
+      "pos_rate": 0.271049827337265,
+      "auroc": 0.9873636478294979,
+      "auprc": 0.9798537172219931,
+      "r_at_1fpr": 0.9006259780907668,
+      "f1": 0.9329494035376389
+    },
+    {
+      "bucket": "1",
+      "start": "2026-08-07T23:42:26+00:00",
+      "end": "2026-09-08T20:11:44+00:00",
+      "n": 4715,
+      "pos_rate": 0.3917285203933716,
+      "auroc": 0.9855208302656726,
+      "auprc": 0.9847151529777043,
+      "r_at_1fpr": 0.9106659447753113,
+      "f1": 0.9417091114883983
+    },
+    {
+      "bucket": "2",
+      "start": "2026-09-08T20:11:44+00:00",
+      "end": "2026-10-11T07:31:20+00:00",
+      "n": 4715,
+      "pos_rate": 0.4254506826400757,
+      "auroc": 0.9850796447865705,
+      "auprc": 0.9860572826123881,
+      "r_at_1fpr": 0.9112662013958126,
+      "f1": 0.9392265193370165
+    }
+  ],
+  "external": {
+    "auroc": 0.9717452559116002,
+    "auprc": 0.9523309908968627,
+    "r_at_1fpr": 0.8693715982187036,
+    "brier": 0.0340996694716532,
+    "ece": 0.045157229882233814,
+    "threshold": 0.5723929722568528,
+    "accuracy": 0.9643409254869628,
+    "precision": 0.952947539210384,
+    "recall": 0.871845620979713,
+    "f1": 0.9105943152454781,
+    "mcc": 0.889749181961766,
+    "tp": 1762.0,
+    "fp": 87.0,
+    "fn": 259.0,
+    "tn": 7595.0,
+    "locked_fpr": 0.01132517573548555,
+    "r_at_01fpr": 0.8401781296387927
+  },
+  "paired_root": {
+    "n": 7682,
+    "flips": 0,
+    "max_delta": 1.7180444859654642e-05
+  },
+  "slash": {
+    "n": 7682,
+    "fp": 87,
+    "fpr": 0.01132517573548555
+  },
+  "stress": {
+    "n": 7682,
+    "fp": 7682,
+    "fpr": 1.0
+  },
+  "reserve": {
+    "n": 10000,
+    "fp": 62,
+    "fpr": 0.0062
+  },
+  "secondary_control": {
+    "auroc": 0.9763170212765957,
+    "auprc": 0.9521726938696329,
+    "r_at_1fpr": 0.8782780801583374,
+    "brier": 0.02624669123461597,
+    "ece": 0.040730881530312235,
+    "threshold": 0.5723929722568528,
+    "accuracy": 0.9732967307212378,
+    "precision": 0.9660087719298246,
+    "recall": 0.871845620979713,
+    "f1": 0.916514954486346,
+    "mcc": 0.9023492600243351,
+    "tp": 1762.0,
+    "fp": 62.0,
+    "fn": 259.0,
+    "tn": 9938.0,
+    "locked_fpr": 0.0062,
+    "r_at_01fpr": 0.8461157842652153
+  },
+  "cpu_check_max_abs": 7.1674836918445e-05
+}
