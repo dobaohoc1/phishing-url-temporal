@@ -1,0 +1,8 @@
+﻿Tiêu chí,Kiểm thử chính,Kiểm thử ngoài
+Nhóm có URL phishing,4.383,1.872
+Phát hiện ít nhất một URL,"4.058 (92,58%)","1.666 (89,00%)"
+Phát hiện mọi URL phishing,"3.884 (88,62%)","1.634 (87,29%)"
+Chỉ phát hiện một phần,174,32
+Không phát hiện URL nào,325,206
+Recall trung bình theo nhóm,"90,74%","88,23%"
+Recall tính theo từng URL,"90,27%","88,22%"

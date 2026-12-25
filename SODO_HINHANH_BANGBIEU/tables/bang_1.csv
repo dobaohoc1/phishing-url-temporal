@@ -1,0 +1,5 @@
+﻿Câu,Giả thuyết cần kiểm tra,Phép đánh giá
+RQ1,Hybrid xếp hạng tốt hơn TCN–Attention trên tên miền chưa gặp.,So sánh AP theo cặp trên cùng mẫu và ước lượng khoảng tin cậy.
+RQ2,Cụm ký tự giúp nhận diện thương hiệu tốt hơn từ khóa.,Đối chiếu AP và F1 theo hai cách tính micro và macro.
+RQ3,Ngưỡng chọn ở giai đoạn trước duy trì mức báo nhầm tối đa 1%.,"Giữ ngưỡng cố định, đo FPR theo tháng và trên tập ngoài."
+RQ4,Các cách giải thích cùng chỉ ra vùng ký tự quan trọng.,So vị trí có trọng số cao nhất với vùng nhạy khi che ký tự.

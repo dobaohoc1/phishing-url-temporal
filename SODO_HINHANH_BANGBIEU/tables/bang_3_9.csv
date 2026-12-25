@@ -1,0 +1,5 @@
+﻿Tập và loại lỗi,Sai 1 lần,Sai 2 lần,Sai cả 3 lần
+"Kiểm thử chính, FP",80,22,22
+"Kiểm thử chính, FN",82,75,429
+"Tập ngoài, FP",118,44,37
+"Tập ngoài, FN",30,22,215

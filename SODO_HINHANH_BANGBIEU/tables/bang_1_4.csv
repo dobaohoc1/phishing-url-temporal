@@ -1,0 +1,5 @@
+﻿Chỉ số,Công thức,Câu hỏi cần trả lời
+Precision,TP / (TP + FP),"Trong các cảnh báo, bao nhiêu trường hợp là phishing?"
+Recall,TP / (TP + FN),"Trong các URL phishing, bao nhiêu trường hợp được phát hiện?"
+FPR,FP / (FP + TN),"Trong các URL giả định hợp lệ, bao nhiêu trường hợp bị báo nhầm?"
+F1,2TP / (2TP + FP + FN),Precision và recall cân bằng ở mức nào?

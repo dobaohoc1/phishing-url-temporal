@@ -1,0 +1,4 @@
+﻿Trường,Nội dung,Vai trò
+url,Chuỗi địa chỉ đầu vào.,Tạo chuỗi ký tự và đặc trưng thống kê.
+label,1 cho PhishTank và 0 cho Tranco.,Nhãn để huấn luyện và đo sai số.
+verification_time,Thời gian xác minh hoặc thời gian mô phỏng.,Xác định thứ tự và các khoảng đánh giá.

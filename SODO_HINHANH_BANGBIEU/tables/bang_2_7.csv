@@ -1,0 +1,6 @@
+﻿Mô hình,Thiết kế thực nghiệm
+Hybrid,"CNN đa tỉ lệ kết hợp BiLSTM, attention và 20 đặc trưng thống kê của URL."
+TCN–Attention,"Bốn khối tích chập có kết nối tắt. Độ giãn lần lượt là 1, 2, 4 và 8. Tổng hợp vị trí bằng attention."
+MLP,Mạng 110–96–96–1. Đầu vào gồm 55 thuộc tính và 55 cờ thiếu. Các cờ bằng 0 khi tính được đủ thuộc tính.
+TARA điều chỉnh,Dùng 25% đầu của tập học làm nguồn. Nhánh cây dùng 64 cây đối xứng tự cài đặt và kết hợp với nhánh mạng nơ-ron.
+Transformer MLM,"Che 15% ký tự để tiền huấn luyện một lượt. Mạng có hai lớp và bốn đầu chú ý, sau đó học phân loại."

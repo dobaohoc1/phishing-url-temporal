@@ -1,0 +1,8 @@
+﻿Hướng nghiên cứu,Tín hiệu sử dụng,Cách áp dụng
+CNN ký tự [2],Bộ lọc tìm cụm ký tự cục bộ ở nhiều vị trí.,So sánh CharCNN với mạng có thêm bộ nhớ hai chiều.
+URLTran [3] và PhishBERT [4],Học biểu diễn theo ngữ cảnh từ chuỗi URL.,Thử mô hình nhỏ dự đoán ký tự bị che trước khi phân loại.
+TCN–Attention [5],Tích chập giãn mở rộng vùng ký tự mà mỗi lớp quan sát.,Dùng TCN làm đối chứng chính cho Hybrid.
+CNN đa tỉ lệ và BiLSTM [6],Kết hợp nhiều độ rộng bộ lọc với ngữ cảnh hai chiều.,Thử ba bộ lọc khác cỡ và ba bộ lọc cùng cỡ.
+HET [7] và FastText–BiLSTM [8],Biểu diễn hỗn hợp hoặc cụm ký tự có ngữ cảnh.,Khảo sát nhánh đặc trưng bổ sung và mô hình n-gram.
+Đánh giá theo nhóm [9],Tách các máy chủ có quan hệ với nhau.,Loại nhóm tên miền đã xuất hiện ở giai đoạn trước.
+MLP và TARA [10],Đánh giá khi dữ liệu thay đổi và mức báo nhầm thấp.,Đo recall tại hai giới hạn FPR và kiểm tra ngưỡng cố định.

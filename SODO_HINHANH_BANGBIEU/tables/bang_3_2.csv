@@ -1,0 +1,5 @@
+﻿Thành phần thay đổi,Δ AP,Cận dưới đã hiệu chỉnh,Cận trên đã hiệu chỉnh
+Ba nhân cỡ 5,"−0,000244","−0,000601","0,000135"
+Thay attention bằng trung bình,"0,000258","−0,000244","0,000758"
+Bỏ nhánh thống kê,"0,000430","0,000019","0,000892"
+Dùng focal loss,"−0,000014","−0,000401","0,000352"

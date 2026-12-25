@@ -1,0 +1,5 @@
+﻿Phương pháp,Thông tin cần có,Giới hạn đối với đề tài
+Tra danh sách,Địa chỉ hoặc tên miền đã được xác minh từ trước.,Khó đánh giá khả năng phát hiện trên tên miền chưa có trong danh sách.
+Phân tích chuỗi,Ký tự của URL và các đại lượng tính trực tiếp từ chuỗi.,"Không quan sát được biểu mẫu, hình ảnh hay mục đích thực tế của trang."
+Phân tích hạ tầng,"Mốc đăng ký, lịch sử DNS, mạng lưu trữ và các bản ghi liên quan.",Cần dữ liệu tương ứng với thời điểm ra quyết định để tránh dùng thông tin tương lai.
+Phân tích nội dung,"Bản sao trang, văn bản và cấu trúc giao diện.",Dự án không lưu nội dung trang nên chưa có cơ sở đánh giá hướng này.

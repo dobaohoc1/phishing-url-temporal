@@ -1,0 +1,7 @@
+﻿Nhóm,Số chiều,Đại lượng
+Độ dài,3,"Số ký tự của toàn URL, tên máy chủ và đường dẫn."
+Ký tự đặc biệt,8,"Số dấu chấm, gạch nối, gạch dưới, gạch chéo, chấm hỏi, bằng, phần trăm và @."
+Chữ số,2,Tổng chữ số và tỷ lệ chữ số trong URL.
+Phân bố ký tự,1,Entropy tính từ tần suất ký tự.
+Tên máy chủ,3,"Số dấu chấm, cờ địa chỉ IPv4 và cờ có dấu hai chấm trong tên máy chủ."
+Dấu hiệu khác,3,"Cờ có ký tự @, cờ bắt đầu bằng https và số từ khóa trong danh sách xuất hiện trong URL."
